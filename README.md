@@ -37,22 +37,22 @@ Total: **54,711** lines of code across **177** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 531 · **Forks**: 47 · **Open issues**: 80 · **Contributors**: 26
+- **Stars**: 532 · **Forks**: 48 · **Open issues**: 80 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 168 · **Merged PRs**: 187 · **Open PRs**: 0 · **Closed issues**: 80 · **Open issues**: 0 · **Commits**: 1014
+- **Releases**: 168 · **Merged PRs**: 187 · **Open PRs**: 1 · **Closed issues**: 80 · **Open issues**: 0 · **Commits**: 1014
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 6 | 5 | 0 | 1 | 0 | 14 |
-| 90d | 2026-09-10 | 7 | 6 | 0 | 3 | 0 | 20 |
-| last180d | 2026-06-12 | 14 | 13 | 0 | 10 | 0 | 59 |
-| 360d | 2025-12-14 | 52 | 52 | 0 | 24 | 0 | 258 |
-| last720d | 2024-12-19 | 100 | 112 | 0 | 61 | 0 | 653 |
+| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 6 | 5 | 1 | 1 | 0 | 14 |
+| 90d | 2026-09-11 | 7 | 6 | 1 | 2 | 0 | 20 |
+| last180d | 2026-06-13 | 13 | 13 | 1 | 10 | 0 | 59 |
+| 360d | 2025-12-15 | 52 | 52 | 1 | 24 | 0 | 258 |
+| last720d | 2024-12-20 | 100 | 112 | 1 | 61 | 0 | 653 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for aicommit2 lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:04:29Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:19:04Z._
