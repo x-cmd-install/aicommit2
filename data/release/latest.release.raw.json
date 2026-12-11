@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/tak-bro/aicommit2/releases/426359329",
-  "assets_url": "https://api.github.com/repos/tak-bro/aicommit2/releases/426359329/assets",
-  "upload_url": "https://uploads.github.com/repos/tak-bro/aicommit2/releases/426359329/assets{?name,label}",
-  "html_url": "https://github.com/tak-bro/aicommit2/releases/tag/v2.16.0",
-  "id": 426359329,
+  "url": "https://api.github.com/repos/tak-bro/aicommit2/releases/477581294",
+  "assets_url": "https://api.github.com/repos/tak-bro/aicommit2/releases/477581294/assets",
+  "upload_url": "https://uploads.github.com/repos/tak-bro/aicommit2/releases/477581294/assets{?name,label}",
+  "html_url": "https://github.com/tak-bro/aicommit2/releases/tag/v2.17.0",
+  "id": 477581294,
   "author": {
     "login": "tak-bro",
     "id": 7614353,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOLLm16M4Zaboh",
-  "tag_name": "v2.16.0",
+  "node_id": "RE_kwDOLLm16M4cd0_u",
+  "tag_name": "v2.17.0",
   "target_commitish": "main",
-  "name": "v2.16.0",
+  "name": "v2.17.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-10-28T07:15:56Z",
-  "updated_at": "2026-10-28T07:16:02Z",
-  "published_at": "2026-10-28T07:16:02Z",
+  "created_at": "2026-12-11T02:17:17Z",
+  "updated_at": "2026-12-11T02:17:22Z",
+  "published_at": "2026-12-11T02:17:22Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/tak-bro/aicommit2/tarball/v2.16.0",
-  "zipball_url": "https://api.github.com/repos/tak-bro/aicommit2/zipball/v2.16.0",
-  "body": "# [2.16.0](https://github.com/tak-bro/aicommit2/compare/v2.15.0...v2.16.0) (2026-10-28)\n\n\n### Features\n\n* **cli:** add -A/--add-all to stage untracked files too ([#281](https://github.com/tak-bro/aicommit2/issues/281)) ([3477edb](https://github.com/tak-bro/aicommit2/commit/3477edbd8ab2f6b3ca006420952f91dee4381b4b)), closes [#278](https://github.com/tak-bro/aicommit2/issues/278) [#278](https://github.com/tak-bro/aicommit2/issues/278) [#278](https://github.com/tak-bro/aicommit2/issues/278)\n\n\n\n"
+  "tarball_url": "https://api.github.com/repos/tak-bro/aicommit2/tarball/v2.17.0",
+  "zipball_url": "https://api.github.com/repos/tak-bro/aicommit2/zipball/v2.17.0",
+  "body": "# [2.17.0](https://github.com/tak-bro/aicommit2/compare/v2.16.0...v2.17.0) (2026-12-11)\n\n\n### Features\n\n* **perplexity:** send X-Pplx-Integration attribution header ([#282](https://github.com/tak-bro/aicommit2/issues/282)) ([8657d2d](https://github.com/tak-bro/aicommit2/commit/8657d2dca5fac452aafbe06fe5c19650d6f44c4a))\n\n\n\n"
 }
