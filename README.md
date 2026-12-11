@@ -14,11 +14,11 @@ x install aicommit2
 
 ## Code insight
 
-Total: **54,711** lines of code across **177** files in the top 5 languages.
+Total: **54,718** lines of code across **177** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 23,108 | 2,342 | 4,008 | 162 |
+| TypeScript | 23,115 | 2,343 | 4,009 | 162 |
 | Json | 19,627 | 0 | 0 | 3 |
 | Yaml | 11,816 | 403 | 908 | 10 |
 | Nix | 69 | 0 | 13 | 1 |
@@ -32,27 +32,27 @@ Total: **54,711** lines of code across **177** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.16.0` (2026-10-28)
-- **Last commit**: 2026-10-28
+- **Latest**: `v2.17.0` (2026-12-11)
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 532 · **Forks**: 48 · **Open issues**: 80 · **Contributors**: 26
+- **Stars**: 532 · **Forks**: 48 · **Open issues**: 80 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 168 · **Merged PRs**: 187 · **Open PRs**: 1 · **Closed issues**: 80 · **Open issues**: 0 · **Commits**: 1014
+- **Releases**: 169 · **Merged PRs**: 188 · **Open PRs**: 0 · **Closed issues**: 80 · **Open issues**: 0 · **Commits**: 1017
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 6 | 5 | 1 | 1 | 0 | 14 |
-| 90d | 2026-09-11 | 7 | 6 | 1 | 2 | 0 | 20 |
-| last180d | 2026-06-13 | 13 | 13 | 1 | 10 | 0 | 59 |
-| 360d | 2025-12-15 | 52 | 52 | 1 | 24 | 0 | 258 |
-| last720d | 2024-12-20 | 100 | 112 | 1 | 61 | 0 | 653 |
+| 30d | 2026-11-11 | 1 | 1 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-12 | 6 | 6 | 0 | 1 | 0 | 17 |
+| 90d | 2026-09-12 | 8 | 7 | 0 | 2 | 0 | 23 |
+| last180d | 2026-06-14 | 14 | 14 | 0 | 10 | 0 | 62 |
+| 360d | 2025-12-16 | 53 | 53 | 0 | 24 | 0 | 261 |
+| last720d | 2024-12-21 | 100 | 113 | 0 | 61 | 0 | 656 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for aicommit2 lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:19:04Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:17:04Z._
