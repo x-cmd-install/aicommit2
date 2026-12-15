@@ -14,11 +14,11 @@ x install aicommit2
 
 ## Code insight
 
-Total: **57,049** lines of code across **190** files in the top 5 languages.
+Total: **57,118** lines of code across **190** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 24,559 | 2,401 | 4,135 | 174 |
+| TypeScript | 24,628 | 2,409 | 4,140 | 174 |
 | Json | 19,633 | 0 | 0 | 3 |
 | Yaml | 11,876 | 403 | 915 | 10 |
 | Css | 783 | 21 | 151 | 1 |
@@ -32,8 +32,8 @@ Total: **57,049** lines of code across **190** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.17.1` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Latest**: `v2.17.2` (2026-12-15)
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **57,049** lines of code across **190** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 170 · **Merged PRs**: 191 · **Open PRs**: 2 · **Closed issues**: 80 · **Open issues**: 0 · **Commits**: 1022
+- **Releases**: 171 · **Merged PRs**: 193 · **Open PRs**: 1 · **Closed issues**: 80 · **Open issues**: 0 · **Commits**: 1026
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 4 | 2 | 0 | 0 | 8 |
-| last60d | 2026-10-15 | 7 | 7 | 2 | 1 | 0 | 16 |
-| 90d | 2026-09-15 | 8 | 10 | 2 | 2 | 0 | 25 |
-| last180d | 2026-06-17 | 15 | 17 | 2 | 10 | 0 | 67 |
-| 360d | 2025-12-19 | 54 | 56 | 2 | 23 | 0 | 253 |
-| last720d | 2024-12-24 | 100 | 116 | 2 | 61 | 0 | 661 |
+| 30d | 2026-11-15 | 3 | 6 | 1 | 0 | 0 | 12 |
+| last60d | 2026-10-16 | 6 | 9 | 1 | 1 | 0 | 20 |
+| 90d | 2026-09-16 | 9 | 12 | 1 | 2 | 0 | 29 |
+| last180d | 2026-06-18 | 16 | 19 | 1 | 10 | 0 | 71 |
+| 360d | 2025-12-20 | 55 | 58 | 1 | 23 | 0 | 257 |
+| last720d | 2024-12-25 | 100 | 118 | 1 | 61 | 0 | 665 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for aicommit2 lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:05:34Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:11:09Z._
