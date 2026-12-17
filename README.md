@@ -37,7 +37,7 @@ Total: **57,118** lines of code across **190** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 533 · **Forks**: 48 · **Open issues**: 80 · **Contributors**: 27
+- **Stars**: 532 · **Forks**: 48 · **Open issues**: 80 · **Contributors**: 27
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **57,118** lines of code across **190** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 6 | 1 | 0 | 0 | 12 |
-| last60d | 2026-10-17 | 6 | 9 | 1 | 1 | 0 | 20 |
-| 90d | 2026-09-17 | 9 | 12 | 1 | 2 | 0 | 29 |
-| last180d | 2026-06-19 | 16 | 19 | 1 | 10 | 0 | 71 |
-| 360d | 2025-12-21 | 55 | 58 | 1 | 23 | 0 | 257 |
-| last720d | 2024-12-26 | 100 | 118 | 1 | 61 | 0 | 665 |
+| 30d | 2026-11-17 | 3 | 6 | 1 | 0 | 0 | 12 |
+| last60d | 2026-10-18 | 6 | 9 | 1 | 1 | 0 | 20 |
+| 90d | 2026-09-18 | 9 | 12 | 1 | 2 | 0 | 29 |
+| last180d | 2026-06-20 | 16 | 19 | 1 | 10 | 0 | 71 |
+| 360d | 2025-12-22 | 55 | 58 | 1 | 21 | 0 | 257 |
+| last720d | 2024-12-27 | 100 | 118 | 1 | 61 | 0 | 665 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for aicommit2 lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:10:43Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:45:40Z._
