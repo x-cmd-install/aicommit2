@@ -47,12 +47,12 @@ Total: **57,140** lines of code across **191** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 7 | 1 | 0 | 0 | 15 |
-| last60d | 2026-10-29 | 4 | 7 | 1 | 0 | 0 | 15 |
-| 90d | 2026-09-29 | 10 | 12 | 1 | 2 | 0 | 32 |
-| last180d | 2026-07-01 | 17 | 20 | 1 | 10 | 0 | 67 |
-| 360d | 2026-01-02 | 53 | 56 | 1 | 20 | 0 | 249 |
-| last720d | 2025-01-07 | 100 | 119 | 1 | 61 | 0 | 668 |
+| 30d | 2026-11-29 | 4 | 7 | 1 | 0 | 0 | 15 |
+| last60d | 2026-10-30 | 4 | 7 | 1 | 0 | 0 | 15 |
+| 90d | 2026-09-30 | 10 | 12 | 1 | 2 | 0 | 32 |
+| last180d | 2026-07-02 | 17 | 20 | 1 | 9 | 0 | 67 |
+| 360d | 2026-01-03 | 53 | 56 | 1 | 18 | 0 | 249 |
+| last720d | 2025-01-08 | 100 | 119 | 1 | 61 | 0 | 668 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for aicommit2 lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:00:47Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:57:51Z._
