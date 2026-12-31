@@ -14,11 +14,11 @@ x install aicommit2
 
 ## Code insight
 
-Total: **57,140** lines of code across **191** files in the top 5 languages.
+Total: **57,139** lines of code across **191** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 24,650 | 2,409 | 4,144 | 175 |
+| TypeScript | 24,649 | 2,409 | 4,144 | 175 |
 | Json | 19,633 | 0 | 0 | 3 |
 | Yaml | 11,876 | 403 | 915 | 10 |
 | Css | 783 | 21 | 151 | 1 |
@@ -32,27 +32,27 @@ Total: **57,140** lines of code across **191** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.17.3` (2026-12-28)
-- **Last commit**: 2026-12-28
+- **Latest**: `v2.17.4` (2026-12-31)
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 533 · **Forks**: 53 · **Open issues**: 80 · **Contributors**: 28
+- **Stars**: 532 · **Forks**: 53 · **Open issues**: 80 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 172 · **Merged PRs**: 194 · **Open PRs**: 2 · **Closed issues**: 80 · **Open issues**: 0 · **Commits**: 1029
+- **Releases**: 173 · **Merged PRs**: 195 · **Open PRs**: 1 · **Closed issues**: 80 · **Open issues**: 0 · **Commits**: 1032
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 4 | 7 | 2 | 0 | 0 | 15 |
-| last60d | 2026-10-31 | 4 | 7 | 2 | 0 | 0 | 15 |
-| 90d | 2026-10-01 | 10 | 12 | 2 | 2 | 0 | 32 |
-| last180d | 2026-07-03 | 17 | 20 | 2 | 9 | 0 | 67 |
-| 360d | 2026-01-04 | 53 | 56 | 2 | 18 | 0 | 249 |
-| last720d | 2025-01-09 | 100 | 119 | 2 | 61 | 0 | 668 |
+| 30d | 2026-12-01 | 5 | 8 | 1 | 0 | 0 | 18 |
+| last60d | 2026-11-01 | 5 | 8 | 1 | 0 | 0 | 18 |
+| 90d | 2026-10-02 | 11 | 13 | 1 | 2 | 0 | 35 |
+| last180d | 2026-07-04 | 18 | 21 | 1 | 9 | 0 | 70 |
+| 360d | 2026-01-05 | 54 | 57 | 1 | 18 | 0 | 252 |
+| last720d | 2025-01-10 | 100 | 120 | 1 | 61 | 0 | 671 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for aicommit2 lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:06:34Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:04:53Z._
